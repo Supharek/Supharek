@@ -6,15 +6,15 @@ I’m looking for an embedded systems internship from **March to May 2027**. I w
 
 ## Selected projects
 
-Each link opens a short engineering note on the design, the problem I worked on and how I tested it.
+Each repository includes a write-up of the design, the problem I worked on and how I tested it.
 
 | Project | What I worked on |
 | :--- | :--- |
-| [SeiCore AI](https://github.com/Supharek/Supharek/blob/main/projects/seicore.md) · EV battery monitor | Assembled a 46-cell pack, wrote a BLE parser and analyzed 2,981 field readings from an electric motorcycle. |
-| [Coffee moisture sensor](https://github.com/Supharek/Supharek/blob/main/projects/tesa.md) · TESA Top Gun Rally 2026 | Worked with team TGR-31 to calibrate a capacitance meter. Two circuit changes cut measurement jitter by about a factor of four. |
-| [Kutsuriya](https://github.com/Supharek/Supharek/blob/main/projects/kutsuriya.md) · Pill dispenser prototype | Used an infrared sensor to check each dispense. Built a test mode that runs a 30-minute wait in 10 seconds. |
-| [IoT Practice Lab](https://github.com/Supharek/Supharek/blob/main/projects/mqtt.md) · MQTT telemetry | Sent sensor readings to a Raspberry Pi 5 and investigated why messages failed on a campus Wi-Fi network. |
-| [Amadeus](https://github.com/Supharek/Supharek/blob/main/projects/amadeus.md) · Desktop and Android assistant | Fixed a timing bug that delayed completion updates across devices. All 41 backend and mobile tests passed. |
+| [SeiCore AI](https://github.com/Supharek/SeiCore-BMS) · EV battery monitor | Assembled a 46-cell pack, wrote a BLE parser and analyzed 2,981 field readings from an electric motorcycle. |
+| [Coffee moisture sensor](https://github.com/Supharek/TESA-Capacitive-Sensor) · TESA Top Gun Rally 2026 | Worked with team TGR-31 to calibrate a capacitance meter. Two circuit changes cut measurement jitter by about a factor of four. |
+| [Kutsuriya](https://github.com/Supharek/Kutsuriya-Smart-Dispenser) · Pill dispenser prototype | Used an infrared sensor to check each dispense. Built a test mode that runs a 30-minute wait in 10 seconds. |
+| [IoT Practice Lab](https://github.com/Supharek/ESP32-MQTT-Telemetry) · MQTT telemetry | Sent sensor readings to a Raspberry Pi 5 and investigated why messages failed on a campus Wi-Fi network. |
+| [Amadeus](https://github.com/Supharek/Amadeus-System) · Desktop and Android assistant | Fixed a timing bug that delayed completion updates across devices. All 41 backend and mobile tests passed. |
 
 ## How I work
 
