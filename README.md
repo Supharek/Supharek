@@ -1,23 +1,27 @@
-# Supharek Manakul
+# Supharek Manakul (ศุภฤกษ์ มะนะกุล)
 
-**Embedded systems & IoT · Computer Engineering at KMITL, Prince of Chumphon Campus**
+**Computer Engineering (Year 3) · KMITL, Prince of Chumphon Campus**  
+*GPA: 3.40 / 4.00 · KMITL Type-B Scholarship Recipient (Year 1 Term 2 – Present)*
 
-I’m looking for an embedded systems internship from **March to May 2027**. I write C++ firmware for the ESP32 and use Python to study what happens on real hardware. I particularly enjoy tracking down unexpected readings, from noise on a sensor board to timing differences in battery data.
+I am looking for an **Embedded Systems, Firmware, IoT, or Hardware–Software Integration Internship** from **March to May 2027**.
 
-## Selected projects
+In team and personal projects, I take ownership of the **hands-on hardware side**—from circuit assembly, soldering, EasyEDA PCB layout, and SketchUp 3D enclosure printing to flashing, calibrating, and debugging ESP32 systems on real physical hardware. When a system misbehaves, I trace the root cause from measurements and keep iterating until it works reliably.
 
-Each repository includes a write-up of the design, the problem I worked on and how I tested it.
+## Selected Engineering Projects
 
-| Project | What I worked on |
+| Project | Highlights & My Role |
 | :--- | :--- |
-| [SeiCore AI](https://github.com/Supharek/SeiCore-BMS) · EV battery monitor | Assembled a 46-cell pack, wrote a BLE parser and analyzed 2,981 field readings from an electric motorcycle. |
-| [Coffee moisture sensor](https://github.com/Supharek/TESA-Capacitive-Sensor) · TESA Top Gun Rally 2026 | Worked with team TGR-31 to calibrate a capacitance meter. Two circuit changes cut measurement jitter by about a factor of four. |
-| [Kutsuriya](https://github.com/Supharek/Kutsuriya-Smart-Dispenser) · Pill dispenser prototype | Used an infrared sensor to check each dispense. Built a test mode that runs a 30-minute wait in 10 seconds. |
-| [IoT Practice Lab](https://github.com/Supharek/ESP32-MQTT-Telemetry) · MQTT telemetry | Sent sensor readings to a Raspberry Pi 5 and investigated why messages failed on a campus Wi-Fi network. |
-| [Amadeus](https://github.com/Supharek/Amadeus-System) · Desktop and Android assistant | Fixed a timing bug that delayed completion updates across devices. All 41 backend and mobile tests passed. |
+| **[SeiCore AI](https://github.com/Supharek/SeiCore-BMS)** · 72V EV Battery & BMS Telemetry | Designed and assembled a 46-cell (23S2P) LiFePO₄ pack with JK Smart BMS; tested ESP32 BLE telemetry across 2,981+ real road readings (−64.46 A peak load, +7.39 A regen). |
+| **[Capacitive & Coffee Moisture Sensor](https://github.com/Supharek/TESA-Capacitive-Sensor)** · TESA Top Gun Rally 2026 | Hardware & ESP32 owner in Team TGR-31 (5 members). Built the LM393 circuit, solved laptop-adapter ground leakage during calibration, cut jitter ~4×, and prepared an ADC backup firmware. |
+| **[Kutsuriya](https://github.com/Supharek/Kutsuriya-Smart-Dispenser)** · Smart Pill Dispenser | Hardware & design lead (4 members). Designed the EasyEDA PCB, modeled/3D-printed the enclosure (SketchUp), soldered/assembled the working dispenser with IR retry + ESP32-CAM intake verification. |
+| **[Amadeus](https://github.com/Supharek/Amadeus-System)** · Local-First AI Assistant | Designed and tested a local-first Python FastAPI + SQLite + WebSocket assistant across PC and Android, aiming to expand into voice-to-hardware IoT control. |
 
-## How I work
+*Additional Practice Lab:* [ESP32 MQTT Telemetry](https://github.com/Supharek/ESP32-MQTT-Telemetry) — Pre-competition ESP32 JSON/MQTT client and campus Wi-Fi captive-portal debugging.
 
-On a team, I like to compare observations before deciding what to change. At TESA, we used reference capacitors to check how much the readings varied. That gave us a way to judge each circuit change before moving on to coffee beans.
+## Technical Skills
 
-**Tools I use** · ESP32, PlatformIO, C/C++, BLE, MQTT, Python, TypeScript, Git, Unity, Pytest and Vitest
+- **Hardware & Prototyping:** Circuit Assembly, Soldering, Multimeter & Capacitance Meter, EasyEDA PCB Design, SketchUp 3D Modeling & 3D Printing, LiFePO₄ Battery Pack & Smart BMS
+- **Embedded & Firmware:** ESP32, C/C++ (Arduino Framework, PlatformIO), GPIO, ADC, Analog Comparator (`LM393`), Peripherals (RTC, TFT, Stepper, IR, DFPlayer)
+- **Communication & IoT:** BLE, MQTT, Wi-Fi, UART / Serial CLI, Blynk
+- **Software & Workflow:** Python, Git, Datasheet Reading, Real-Hardware Calibration & Debugging, AI-Assisted Development (verified on physical hardware)
+- **Languages:** Thai (Native) · English (A2 — technical manuals & datasheets) · Japanese (Beginner — studying for JLPT N4)

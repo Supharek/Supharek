@@ -1,21 +1,20 @@
-# Amadeus
+# Amadeus — Local-First Multi-Platform AI Assistant
 
-**Local-first AI assistant · Python, FastAPI, SQLite, WebSocket, TypeScript, Android**
+**Personal software architecture project · Python (FastAPI), SQLite, WebSocket, Android Companion**
 
-I built a desktop and mobile assistant that lets the user approve actions and roll back changes using checkpoints. The backend stores state in SQLite and sends progress updates to connected clients over WebSocket.
+Amadeus is a local-first AI assistant designed to keep user memory and state on the local machine (`SQLite`) while supporting real-time interaction across desktop and Android devices over WebSocket.
 
-## Debugging a delayed completion update
+## My Role & Development Scope
 
-A background task could finish before the interface reported completion. I traced the delay to a race between the background task and the WebSocket bridge. I corrected the event ordering so the desktop and Android clients received the completion update as soon as the task finished.
+- **System Concept, Architecture Direction & Testing:** Defined the local-first design, approval/checkpoint workflow, and multi-device requirements; used AI-assisted coding to build the FastAPI backend, web UI, and Android USB companion, while personally testing and validating behavior across PC and mobile.
+- **Debugging Delayed Notifications:** Identified and resolved a completion-update delay where background tasks finished before the UI received status updates, improving WebSocket event ordering across desktop and Android clients.
 
-## Verification
+## Hardware Integration Vision *(Planned / Future Work)*
 
-| Check | Recorded result |
-| --- | ---: |
-| Backend tests with Pytest | 12/12 passed |
-| Mobile tests with Vitest | 29/29 passed |
-| TypeScript check with `tsc --noEmit` | 0 errors |
+> Note: The hardware control bridge below is a **planned next phase** and is not yet implemented on physical hardware.
 
-The bug changed how I think about completion in a multi-device app. I need to check both when the backend finishes and when the person using the app sees the result.
+My longer-term goal for Amadeus is to connect voice/AI commands to physical embedded hardware—such as controlling relays, lights, and home sensors via ESP32 and MQTT/Blynk IoT—bridging my embedded hardware background with local AI software.
 
-[← All projects](https://github.com/Supharek#selected-projects)
+*(Private databases, API keys, and local model weights are intentionally excluded from this repository.)*
+
+[← Back to Profile](https://github.com/Supharek)
