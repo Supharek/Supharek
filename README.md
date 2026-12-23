@@ -12,7 +12,7 @@ In team and personal projects, I take ownership of the **hands-on hardware side*
 | Project | Highlights & My Role |
 | :--- | :--- |
 | **[SeiCore AI](https://github.com/Supharek/SeiCore-BMS)** · 72V EV Battery & BMS Telemetry | Designed and assembled a 46-cell (23S2P) LiFePO₄ pack with JK Smart BMS; tested ESP32 BLE telemetry across 2,981+ real road readings (−64.46 A peak load, +7.39 A regen). |
-| **[Capacitive & Coffee Moisture Sensor](https://github.com/Supharek/TESA-Capacitive-Sensor)** · TESA Top Gun Rally 2026 | Hardware & ESP32 owner in Team TGR-31 (5 members). Built the LM393 circuit, solved laptop-adapter ground leakage during calibration, cut jitter ~4×, and prepared an ADC backup firmware. |
+| **[Coffee Bean Moisture Sensor](https://github.com/Supharek/TESA-Capacitive-Sensor)** · TESA Top Gun Rally 2026 | Hardware & ESP32 owner in Team TGR-31 (5 members). Built the LM393 circuit & soldered the copper-plate sensor box (1 cm spacing), calibrated across 7.2%–14.5% samples, fixed laptop-adapter calibration offset, and measured 6.9% vs 6.6%–7.2% on the judges' meter. |
 | **[Kutsuriya](https://github.com/Supharek/Kutsuriya-Smart-Dispenser)** · Smart Pill Dispenser | Hardware & design lead (4 members). Designed EasyEDA PCB, 3D-printed SketchUp enclosure, built a 32140 LiFePO₄ (3.2V 15Ah) + BMS + USB Type-C power system, soldered/assembled the working dispenser with IR, ESP32-CAM & Blynk IoT. |
 | **[Amadeus](https://github.com/Supharek/Amadeus-System)** · AI Assistant (PC & Android) | Designed and tested a cross-platform AI assistant connecting **Gemini API** with a local SQLite database (`FastAPI` + `WebSocket`) across PC and Android, aiming to expand into voice-to-hardware IoT control. |
 
