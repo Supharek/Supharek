@@ -1,19 +1,19 @@
-# Amadeus — Local-First Multi-Platform AI Assistant
+# Amadeus — Cross-Platform AI Assistant (PC & Android)
 
-**Personal software architecture project · Python (FastAPI), SQLite, WebSocket, Android Companion**
+**Personal software architecture project · Gemini API, Python (FastAPI), SQLite, WebSocket, Android (Capacitor APK)**
 
-Amadeus is a local-first AI assistant designed to keep user memory and state on the local machine (`SQLite`) while supporting real-time interaction across desktop and Android devices over WebSocket.
+Amadeus is a personal AI assistant running across Windows PC and Android. It connects to **Gemini API** (with optional local Ollama fallback) for AI responses while storing user memory and application state on the local machine (`SQLite` on PC / `Dexie` on Android) and synchronizing updates over WebSocket.
 
 ## My Role & Development Scope
 
-- **System Concept, Architecture Direction & Testing:** Defined the local-first design, approval/checkpoint workflow, and multi-device requirements; used AI-assisted coding to build the FastAPI backend, web UI, and Android USB companion, while personally testing and validating behavior across PC and mobile.
-- **Debugging Delayed Notifications:** Identified and resolved a completion-update delay where background tasks finished before the UI received status updates, improving WebSocket event ordering across desktop and Android clients.
+- **System Concept, Architecture Direction & Testing:** Defined the cross-platform requirements, approval/checkpoint workflow, and PC-to-Android bridge; used AI-assisted coding to build the FastAPI backend, web UI, and Android APK, while personally testing and validating behavior across both desktop and mobile devices.
+- **Debugging Delayed Notifications:** Identified and resolved a completion-update delay where background tasks finished before the UI reported completion, fixing WebSocket event ordering and re-testing across PC and Android.
 
 ## Hardware Integration Vision *(Planned / Future Work)*
 
 > Note: The hardware control bridge below is a **planned next phase** and is not yet implemented on physical hardware.
 
-My longer-term goal for Amadeus is to connect voice/AI commands to physical embedded hardware—such as controlling relays, lights, and home sensors via ESP32 and MQTT/Blynk IoT—bridging my embedded hardware background with local AI software.
+My longer-term goal for Amadeus is to connect voice/AI commands to physical embedded hardware—such as controlling relays, lights, and home sensors via ESP32 and MQTT/Blynk IoT—bridging my embedded hardware background with AI applications.
 
 *(Private databases, API keys, and local model weights are intentionally excluded from this repository.)*
 

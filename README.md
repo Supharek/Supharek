@@ -14,7 +14,7 @@ In team and personal projects, I take ownership of the **hands-on hardware side*
 | **[SeiCore AI](https://github.com/Supharek/SeiCore-BMS)** · 72V EV Battery & BMS Telemetry | Designed and assembled a 46-cell (23S2P) LiFePO₄ pack with JK Smart BMS; tested ESP32 BLE telemetry across 2,981+ real road readings (−64.46 A peak load, +7.39 A regen). |
 | **[Capacitive & Coffee Moisture Sensor](https://github.com/Supharek/TESA-Capacitive-Sensor)** · TESA Top Gun Rally 2026 | Hardware & ESP32 owner in Team TGR-31 (5 members). Built the LM393 circuit, solved laptop-adapter ground leakage during calibration, cut jitter ~4×, and prepared an ADC backup firmware. |
 | **[Kutsuriya](https://github.com/Supharek/Kutsuriya-Smart-Dispenser)** · Smart Pill Dispenser | Hardware & design lead (4 members). Designed the EasyEDA PCB, modeled/3D-printed the enclosure (SketchUp), soldered/assembled the working dispenser with IR retry + ESP32-CAM intake verification. |
-| **[Amadeus](https://github.com/Supharek/Amadeus-System)** · Local-First AI Assistant | Designed and tested a local-first Python FastAPI + SQLite + WebSocket assistant across PC and Android, aiming to expand into voice-to-hardware IoT control. |
+| **[Amadeus](https://github.com/Supharek/Amadeus-System)** · AI Assistant (PC & Android) | Designed and tested a cross-platform AI assistant connecting **Gemini API** with a local SQLite database (`FastAPI` + `WebSocket`) across PC and Android, aiming to expand into voice-to-hardware IoT control. |
 
 *Additional Practice Lab:* [ESP32 MQTT Telemetry](https://github.com/Supharek/ESP32-MQTT-Telemetry) — Pre-competition ESP32 JSON/MQTT client and campus Wi-Fi captive-portal debugging.
 
